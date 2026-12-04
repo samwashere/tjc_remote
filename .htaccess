@@ -1,0 +1,4 @@
+# HTML: always revalidate (fast 304 if unchanged, fresh content if updated)
+<FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+</FilesMatch>
